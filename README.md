@@ -1,6 +1,6 @@
 # Email campaign system
 
-A dashboard where a small team writes its email campaigns, sends them slowly, and reads the replies. I built it for a client. It works in Arabic and English and is in use today, behind a login.
+A dashboard where a small team writes its email campaigns, sends them slowly, and reads the replies. I built it for a client between January and May 2026. It works in Arabic and English and is in use today, behind a login.
 
 ## The problem
 
